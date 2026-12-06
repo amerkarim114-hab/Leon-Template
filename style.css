@@ -180,7 +180,7 @@ button { font: inherit; color: inherit; }
   place-items: center;
   min-height: calc(100vh - 86px);
   min-height: calc(100svh - 86px);
-  background: #dfe7e6 url("images/mountain.jpg") center / cover no-repeat;
+  background: #dfe7e6 url("mountain.jpg") center / cover no-repeat;
 }
 .landing::after {
   content: "";
